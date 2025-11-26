@@ -1,6 +1,6 @@
 ## PREDICTv4.1.1 R package
 
-The PREDICTv4.1.1 R package provides the most up-to-date implementation of the PREDICT breast cancer prognostic tool, recalibrated using contemporary U.S. data to improve accuracy across racial and ethnic groups. Building on earlier versions, PREDICTv4.1.1 integrates a comprehensive set of clinical variables—including demographics, tumor biomarkers, and treatment information—to generate individualized survival predictions.
+The PREDICTv4.1.1 R package provides the most up-to-date implementation of the PREDICT breast cancer prognostic tool, recalibrated using contemporary U.S. data to improve accuracy across racial and ethnic groups. Building on earlier versions, PREDICTv4.1.1 integrates a comprehensive set of clinical variables, including demographics, tumor biomarkers, and treatment information, to generate individualized survival predictions.
 
 PREDICTv4.1.1 also enables optional incorporation of Oncotype DX recurrence scores. Our evaluation shows that while recalibration markedly enhances performance for diverse populations, the incremental benefit of adding Oncotype DX is modest, resulting in limited reclassification of chemotherapy benefit. Overall, the package supports clinicians and researchers by delivering more accurate survival prediction and refined, evidence-based guidance for chemotherapy decision-making.
 
