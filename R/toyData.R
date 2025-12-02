@@ -1,4 +1,4 @@
-#' @title toyData for
+#' @title toyData for running PREDICTv4.1.1
 #'
 #' @description A simulated data set with clinical information for 50 breast cancer cases
 #'
