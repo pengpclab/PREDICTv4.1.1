@@ -10,7 +10,7 @@ PREDICTv4.1.1 also enables optional incorporation of Oncotype DX recurrence scor
 install.packages("devtools")
 library(devtools)
 install_github("pengpclab/PREDICTv4.1.1")
-library(PREDICTv3)
+library(PREDICTv4.1.1)
 ```
 
 ### Example code
